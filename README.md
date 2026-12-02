@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <b><i>"Building high-performance front-end experiences with a focus on Core Web Vitals, accessibility, SEO, and scalable architecture."</i></b>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=KamalAboueidd&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
 </p>
 
