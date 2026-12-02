@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Pixel-art developer workspace at night" width="100%" />
+  <img  alt="Pixel-art developer workspace at night" width="100%" height="768" src="https://github.com/user-attachments/assets/de91394e-2244-4f48-b3ee-5c132c27cd9e" />
 </p>
 
 <p align="center">
@@ -31,6 +31,9 @@
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3d7.png" width="18" align="absmiddle" alt="" /> Front-End Architect and Software Engineer at **Maxon**.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f468-200d-1f3eb.png" width="18" align="absmiddle" alt="" /> Programming Instructor at **OctoDocker**.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f393.png" width="18" align="absmiddle" alt="" /> Graduated from the Faculty of Computer Science and Artificial Intelligence, Egyptian E-Learning University (EELU).
+- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4bc.png" width="18" align="absmiddle" alt="" /> Completed 3 Software Development internships at **NTI** (National Telecommunication Institute), **DEPI** (Digital Egypt Pioneers Initiative), and **ITI** (Information Technology Institute).
+- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f947.png" width="18" align="absmiddle" alt="" /> Won 1st place for Best Project in the **DEPI** training program at the Alexandria level.
+- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png" width="18" align="absmiddle" alt="" /> Ranked 11th out of 2,000 projects at the **Qabila** hackathon with my graduation project, **Atlala**.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/270d.png" width="18" align="absmiddle" alt="" /> Technical Blogger on [<img src="https://img.shields.io/badge/Hashnode-2962FF?style=flat&logo=hashnode&logoColor=white" alt="Hashnode" align="absmiddle" />](https://kamalaboueid.hashnode.dev) [<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" align="absmiddle" />](https://www.linkedin.com/in/kamal-almorsy-31857a28a)
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f680.png" width="18" align="absmiddle" alt="" /> Focused on Front-End Engineering, Web Performance, Core Web Vitals, Accessibility, SEO, and System Architecture.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f331.png" width="18" align="absmiddle" alt="" /> Currently improving my skills in System Design and Software Architecture.
