@@ -38,9 +38,11 @@
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4d6.png" width="18" align="absmiddle" alt="" /> Currently reading **JavaScript: The Definitive Guide**.
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9f0.png" width="28" align="absmiddle" alt="" /> My Skills
-
-<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9f0.png" width="28" align="absmiddle" alt="" /> My Skills
 <p align="center"> <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,threejs,git,react,redux,bootstrap&perline=9" alt="JavaScript, HTML, CSS, Tailwind CSS, Three.js, Git, React, Redux, Bootstrap" /> <br /> <img src="https://skillicons.dev/icons?i=arduino,cpp,python,firebase,nodejs,cypress,jest,sass,supabase&perline=9" alt="Arduino, C++, Python, Firebase, Node.js, Cypress, Jest, Sass, Supabase" /> </p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Always+believe+%E2%9C%A8" />
+</p>
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4dd.png" width="28" align="absmiddle" alt="" /> My latest articles!
 
