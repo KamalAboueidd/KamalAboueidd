@@ -26,8 +26,8 @@
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9d1-200d-1f4bb.png" width="28" align="absmiddle" alt="" /> About me
 
-- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3d7.png" width="18" align="absmiddle" alt="" /> Front-End Architect and Software Engineer at @**Mixon**.
-- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f468-200d-1f3eb.png" width="18" align="absmiddle" alt="" /> Programming Instructor at @**OctoDocker**.
+- <img  width="18" align="absmiddle" alt="" /> Front-End Architect and Software Engineer at @**Mixon**.
+- <img  width="18" align="absmiddle" alt="" /> Programming Instructor at @**OctoDocker**.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f393.png" width="18" align="absmiddle" alt="" /> Graduated from the Faculty of Computer Science and Artificial Intelligence, Egyptian E-Learning University (EELU).
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4bc.png" width="18" align="absmiddle" alt="" /> Completed 3 Software Development internships at **NTI** (National Telecommunication Institute), **DEPI** (Digital Egypt Pioneers Initiative), and **ITI** (Information Technology Institute).
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f947.png" width="18" align="absmiddle" alt="" /> Won 1st place for Best Project in the **DEPI** training program at the Alexandria level.
@@ -40,7 +40,6 @@
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9f0.png" width="28" align="absmiddle" alt="" /> My Skills
 <p align="center"> <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,threejs,git,react,redux,bootstrap&perline=9" alt="JavaScript, HTML, CSS, Tailwind CSS, Three.js, Git, React, Redux, Bootstrap" /> <br /> <img src="https://skillicons.dev/icons?i=arduino,cpp,python,firebase,nodejs,cypress,jest,sass,supabase&perline=9" alt="Arduino, C++, Python, Firebase, Node.js, Cypress, Jest, Sass, Supabase" /> </p>
 
-##Always Believe 
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4dd.png" width="28" align="absmiddle" alt="" /> My latest articles!
 
