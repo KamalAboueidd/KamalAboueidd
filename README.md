@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KamalAboueidd&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=KamalAboueidd&label=Profile%20views&color=blueviolet&style=flat&base=2200" alt="Profile views" />
 </p>
 
 ## Hey, I'm [Kamal](https://github.com/KamalAboueidd)!
