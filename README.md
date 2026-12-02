@@ -39,11 +39,8 @@
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9f0.png" width="28" align="absmiddle" alt="" /> My Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,threejs,git,react,redux,bootstrap&perline=8" alt="JavaScript, HTML, CSS, Three.js, Git, React, Redux, Bootstrap" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=arduino,cpp,c,cs,python,firebase,nodejs,cypress,sass,supabase&perline=10" alt="Arduino, C++, C, C#, Python, Firebase, Node.js, Cypress, Sass, Supabase" />
-</p>
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9f0.png" width="28" align="absmiddle" alt="" /> My Skills
+<p align="center"> <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,threejs,git,react,redux,bootstrap&perline=9" alt="JavaScript, HTML, CSS, Tailwind CSS, Three.js, Git, React, Redux, Bootstrap" /> <br /> <img src="https://skillicons.dev/icons?i=arduino,cpp,python,firebase,nodejs,cypress,jest,sass,supabase&perline=9" alt="Arduino, C++, Python, Firebase, Node.js, Cypress, Jest, Sass, Supabase" /> </p>
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4dd.png" width="28" align="absmiddle" alt="" /> My latest articles!
 
