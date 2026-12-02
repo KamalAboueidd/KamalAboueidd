@@ -15,6 +15,8 @@
       <img src="https://cdn.simpleicons.org/x/000000" alt="X" height="28" />
     </picture>
   </a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/kamal.tech_/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="28" /></a>&nbsp;&nbsp;
+<a href="https://kamalaboueidd.site" title="Website"><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f310.png" alt="Website" height="28" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/kamal-almorsy-31857a28a" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="28" /></a>&nbsp;&nbsp;
   <a href="https://hashnode.com/@kamalaboueidd" title="Hashnode"><img src="https://cdn.simpleicons.org/hashnode/2962FF" alt="Hashnode" height="28" /></a>&nbsp;&nbsp;
   <a href="https://codeforces.com/profile/mrsykmal440" title="Codeforces"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" alt="Codeforces" height="28" /></a>&nbsp;&nbsp;
