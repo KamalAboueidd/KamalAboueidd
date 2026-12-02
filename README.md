@@ -1,5 +1,5 @@
 <p align="center">
-  <img  alt="Pixel-art developer workspace at night" width="100%" height="768" src="https://github.com/user-attachments/assets/de91394e-2244-4f48-b3ee-5c132c27cd9e" />
+  <img  alt="Pixel-art developer workspace at night" width="100%" height="1080" src="https://github.com/user-attachments/assets/de91394e-2244-4f48-b3ee-5c132c27cd9e" />
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9d1-200d-1f4bb.png" width="28" align="absmiddle" alt="" /> About me
 
--- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4bb.png" width="18" align="absmiddle" alt="" /> Front-End Architect and Software Engineer at @**Mixon**.
+- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4bb.png" width="18" align="absmiddle" alt="" /> Front-End Architect and Software Engineer at @**Mixon**.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f433.png" width="18" align="absmiddle" alt="" /> Programming Instructor at @**OctoDocker**.
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f393.png" width="18" align="absmiddle" alt="" /> Graduated from the Faculty of Computer Science and Artificial Intelligence, Egyptian E-Learning University (EELU).
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4bc.png" width="18" align="absmiddle" alt="" /> Completed 3 Software Development internships at **NTI** (National Telecommunication Institute), **DEPI** (Digital Egypt Pioneers Initiative), and **ITI** (Information Technology Institute).
