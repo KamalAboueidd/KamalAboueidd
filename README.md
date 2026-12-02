@@ -1,5 +1,5 @@
 <p align="center">
-  <img  alt="Pixel-art developer workspace at night" width="100%" height="1080" src="https://github.com/user-attachments/assets/de91394e-2244-4f48-b3ee-5c132c27cd9e" />
+  <img  alt="Pixel-art developer workspace at night" width="100%" height="1300" src="https://github.com/user-attachments/assets/de91394e-2244-4f48-b3ee-5c132c27cd9e" />
 </p>
 
 <p align="center">
