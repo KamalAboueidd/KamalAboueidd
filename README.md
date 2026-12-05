@@ -49,7 +49,12 @@
 - [Atomic State: React State with Jotai](https://kamalaboueid.hashnode.dev/atomic-state-react-state-with-jotai)
 - [Proxy Pattern: React State with Valtio](https://kamalaboueid.hashnode.dev/proxy-pattern-react-state-with-valtio)
 - [How I Design Scalable Frontend Systems: The RADIO Framework](https://kamalaboueid.hashnode.dev/how-i-design-scalable-frontend-systems-the-radio-framework)
-<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4da.png" width="18" align="absmiddle" alt="" /> **Series:**
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4da.png" width="18" align="absmiddle" alt="" />
+  <strong>Series:</strong>
+</p>
 
-- [DNS & Domain Fundamentals for Developers](https://kamalaboueid.hashnode.dev/series/dns-and-domain-fundamentals-for-developers)
-- [Browser Security Under the Hood](https://kamalaboueid.hashnode.dev/series/browser-security-under-the-hood)
+<ul>
+  <li><a href="https://kamalaboueid.hashnode.dev/series/dns-and-domain-fundamentals-for-developers">DNS & Domain Fundamentals for Developers</a></li>
+  <li><a href="https://kamalaboueid.hashnode.dev/series/browser-security-under-the-hood">Browser Security Under the Hood</a></li>
+</ul>
