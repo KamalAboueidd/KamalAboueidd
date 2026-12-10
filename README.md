@@ -58,4 +58,3 @@
   <li><a href="https://kamalaboueid.hashnode.dev/series/dns-and-domain-fundamentals-for-developers">DNS & Domain Fundamentals for Developers</a></li>
   <li><a href="https://kamalaboueid.hashnode.dev/series/browser-security-under-the-hood">Browser Security Under the Hood</a></li>
 </ul>
-[![GitArena Stats](https://gitarena.kamaal.online/api/badge/kamalaboueidd.svg?theme=light)](https://gitarena.kamaal.online/profile/kamalaboueidd)
