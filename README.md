@@ -45,6 +45,7 @@
 
 ## <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4dd.png" width="28" align="absmiddle" alt="" /> My latest articles!
 
+- [SEO Not Only The Meta Tags](https://kamalaboueid.hashnode.dev/seo-is-not-only-meta-tags?utm_source=hashnode&utm_medium=feed)
 - [The Difference Between Websites and Web Apps](https://kamalaboueid.hashnode.dev/diffrence-btw-websites-and-web-apps)
 - [Atomic State: React State with Jotai](https://kamalaboueid.hashnode.dev/atomic-state-react-state-with-jotai)
 - [Proxy Pattern: React State with Valtio](https://kamalaboueid.hashnode.dev/proxy-pattern-react-state-with-valtio)
