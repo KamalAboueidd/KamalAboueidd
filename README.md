@@ -57,6 +57,6 @@
 </p>
 
 <ul>
-  <li><a href="https://kamalaboueid.hashnode.dev/series/dns-and-domain-fundamentals-for-developers">DNS & Domain Fundamentals for Developers</a></li>
+  <li><a href="https://kamalaboueid.hashnode.dev/series/dns-and-domain-fundamentals-for-developers">DNS & Domain Fundamentals for Developers .</a></li>
   <li><a href="https://kamalaboueid.hashnode.dev/series/browser-security-under-the-hood">Browser Security Under the Hood</a></li>
 </ul>
