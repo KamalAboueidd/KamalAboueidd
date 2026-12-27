@@ -53,7 +53,7 @@
 - [How I Design Scalable Frontend Systems: The RADIO Framework](https://kamalaboueid.hashnode.dev/how-i-design-scalable-frontend-systems-the-radio-framework)
 <p>
   <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4da.png" width="18" align="absmiddle" alt="" />
-  <strong>Series:</strong>
+  <strong>Series :</strong>
 </p>
 
 <ul>
