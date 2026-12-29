@@ -12,7 +12,7 @@
   <a href="https://x.com/Kamalaboueidd" title="X">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/FFFFFF" />
-      <img src="https://cdn.simpleicons.org/x/000000" alt="X" height="28" />
+      <img src="https://cdn.simpleicons.org/x/000000" alt="XX" height="28" />
     </picture>
   </a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/kamal.tech_/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="28" /></a>&nbsp;&nbsp;
